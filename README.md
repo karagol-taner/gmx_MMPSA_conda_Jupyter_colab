@@ -30,5 +30,5 @@ If you use this workflow in your research, please cite for gmx_MMPBSA:
 Valdés-Tresanco et al. (2021). gmx_MMPBSA: A New Tool to Perform End-State Free Energy Calculations with GROMACS. J. Chem. Theory Comput. 17, 6281-6291.
 
 Also you can consider citing our Benchmarking analysis:
-[Karagöl, T., & Karagöl, A. (2026). Benchmarking Source-Compiled GROMACS on Google Colab Runtimes for Cloud-Based Molecular Dynamics. *Journal of Computer-Aided Molecular Design*, 41(1), 7.](https://doi.org/10.1007/s10822-026-00988-y) ([full-text view via Springer Nature SharedIt](https://rdcu.be/ptoSzBNEzxha)) 
+[Karagöl, T., & Karagöl, A. (2026). Benchmarking Source-Compiled GROMACS on Google Colab Runtimes for Cloud-Based Molecular Dynamics. *Journal of Computer-Aided Molecular Design*, 41(1), 7.](https://doi.org/10.1007/s10822-026-00988-y) ([full-text view via Springer Nature SharedIt](https://rdcu.be/ptoSzBNEzxha) | [Behind the Paper](https://communities.springernature.com/posts/opening-molecular-dynamics-to-any-lab-with-a-browser-benchmarking-source-compiled-gromacs-on-google-colab)) 
 
